@@ -1,3 +1,7 @@
 -Projeto de Controle de Versões
 Responsável: Paulo Ricardo
 Curso: Programador FullStack
+Cronograma:
+- Levantamento de requisitos
+- Desenvolvimento
+- Testes
